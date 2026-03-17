@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Staff Portal | Rotary PU College</title>
+<link rel="icon" href="assets/images/rotary-international-6.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="assets/css/shared.css"/>
+<style>
+  .login-wrapper { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--navy); padding: 40px; position: relative; overflow: hidden; }
+  .login-wrapper::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 100%; background: radial-gradient(circle at top right, rgba(255, 184, 0, 0.15), transparent 40%); z-index: 0; }
+  .login-card { background: rgba(255, 255, 255, 0.05); border-radius: 30px; padding: 60px 50px; box-shadow: var(--shadow-lg); border: 1px solid rgba(255,255,255,0.1); backdrop-filter: blur(20px); width: 100%; max-width: 500px; position: relative; z-index: 1;}
+  .login-logo { width: 80px; height: 80px; margin: 0 auto 30px; display: block; filter: brightness(0) invert(1); }
+  .fi { background: rgba(0,0,0,0.2) !important; color: white !important; border-color: rgba(255,255,255,0.1) !important; }
+</style>
+</head>
+<body>
+
+<div class="login-wrapper">
+  <div class="login-card reveal scale-up">
+    <a href="index.html"><img src="assets/images/rotary-international-6.svg" class="login-logo" alt="Rotary Logo" /></a>
+    <div style="text-align:center; margin-bottom:40px;">
+      <h1 class="sec-h" style="font-size:28px; margin-bottom:8px; color:white;">Staff Webmail & Portal</h1>
+      <p class="sec-sub" style="font-size:14px; color:rgba(255,255,255,0.6);">Authorized access only for faculty and administration.</p>
+    </div>
+    <form style="display:grid; gap:24px;">
+      <div>
+        <label style="display:block; font-size:13px; font-weight:700; color:rgba(255,255,255,0.8); margin-bottom:8px;">Staff Email Address</label>
+        <input type="email" placeholder="name@rotary-cnh.in" class="fi" style="width:100%;" required/>
+      </div>
+      <div>
+        <label style="display:block; font-size:13px; font-weight:700; color:rgba(255,255,255,0.8); margin-bottom:8px; display:flex; justify-content:space-between;">
+          Portal Password
+        </label>
+        <input type="password" placeholder="••••••••" class="fi" style="width:100%;" required/>
+      </div>
+      <button class="btn-gold" style="width:100%; justify-content:center; padding:16px; font-size:16px;">Sign In to Workspace</button>
+      <div style="text-align:center; margin-top:20px;">
+        <a href="index.html" style="font-size:14px; font-weight:600; color:rgba(255,255,255,0.5); text-decoration:none;">← Back to Main Website</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="assets/js/shared.js"></script>
+</body></html>

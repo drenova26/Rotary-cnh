@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Parent Login | Rotary PU College</title>
+<link rel="icon" href="assets/images/rotary-international-6.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="assets/css/shared.css"/>
+<style>
+  .login-wrapper { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--bg-light); padding: 40px; position: relative; overflow: hidden; }
+  .login-card { background: var(--white); border-radius: 30px; padding: 60px 50px; box-shadow: var(--shadow-lg); border: 1px solid var(--border); width: 100%; max-width: 500px; position: relative; z-index: 1; border-top: 6px solid #FFB800;}
+  .login-logo { width: 80px; height: 80px; margin: 0 auto 30px; display: block; }
+</style>
+</head>
+<body>
+
+<div class="login-wrapper">
+  <div class="login-card reveal scale-up">
+    <a href="index.html"><img src="assets/images/rotary-international-6.svg" class="login-logo" alt="Rotary Logo" /></a>
+    <div style="text-align:center; margin-bottom:40px;">
+      <h1 class="sec-h" style="font-size:28px; margin-bottom:8px;">Parent Login</h1>
+      <p class="sec-sub" style="font-size:14px;">Monitor your child's academic progress, attendance, and fee status.</p>
+    </div>
+    <form style="display:grid; gap:24px;">
+      <div>
+        <label style="display:block; font-size:13px; font-weight:700; color:var(--navy); margin-bottom:8px;">Registered Mobile Number</label>
+        <input type="text" placeholder="+91" class="fi" style="width:100%;" required/>
+      </div>
+      <button class="btn-gold" style="width:100%; justify-content:center; padding:16px; font-size:16px;">Send OTP</button>
+      <div style="text-align:center; margin-top:20px;">
+        <a href="index.html" style="font-size:14px; font-weight:600; color:var(--muted); text-decoration:none;">← Back to Main Website</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="assets/js/shared.js"></script>
+</body></html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Student Portal Login | Rotary PU College</title>
+<link rel="icon" href="assets/images/rotary-international-6.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="assets/css/shared.css"/>
+<style>
+  .login-wrapper { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--bg-light); padding: 40px; position: relative; overflow: hidden; }
+  .login-wrapper::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 400px; background: var(--navy); border-bottom-left-radius: 60px; border-bottom-right-radius: 60px; z-index: 0; }
+  .login-card { background: var(--white); border-radius: 30px; padding: 60px 50px; box-shadow: var(--shadow-lg); border: 1px solid var(--border); width: 100%; max-width: 500px; position: relative; z-index: 1; }
+  .login-logo { width: 80px; height: 80px; margin: 0 auto 30px; display: block; }
+</style>
+</head>
+<body>
+
+<div class="login-wrapper">
+  <div class="login-card reveal scale-up">
+    <a href="index.html"><img src="assets/images/rotary-international-6.svg" class="login-logo" alt="Rotary Logo" /></a>
+    <div style="text-align:center; margin-bottom:40px;">
+      <h1 class="sec-h" style="font-size:28px; margin-bottom:8px;">Student Portal</h1>
+      <p class="sec-sub" style="font-size:14px;">Sign in to access your attendance, grades, and resources.</p>
+    </div>
+    <form style="display:grid; gap:24px;">
+      <div>
+        <label style="display:block; font-size:13px; font-weight:700; color:var(--navy); margin-bottom:8px;">Student ID or Email</label>
+        <input type="text" placeholder="e.g. 24RPUC102" class="fi" style="width:100%;" required/>
+      </div>
+      <div>
+        <label style="display:block; font-size:13px; font-weight:700; color:var(--navy); margin-bottom:8px; display:flex; justify-content:space-between;">
+          Password <a href="#" style="color:var(--accent); text-decoration:none;">Forgot?</a>
+        </label>
+        <input type="password" placeholder="••••••••" class="fi" style="width:100%;" required/>
+      </div>
+      <button class="btn-gold" style="width:100%; justify-content:center; padding:16px; font-size:16px;">Secure Login</button>
+      <div style="text-align:center; margin-top:20px;">
+        <a href="index.html" style="font-size:14px; font-weight:600; color:var(--muted); text-decoration:none;">← Back to Main Website</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="assets/js/shared.js"></script>
+</body></html>
